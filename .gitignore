@@ -1,0 +1,16 @@
+# Archivos basura de Windows y Mac
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Configuracion personal de cada editor
+.idea/
+.vscode/
+
+# Registros
+logs/
+*.log
+
+# Configuracion personal de Claude Code
+CLAUDE.local.md
+.claude/settings.local.json
