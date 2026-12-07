@@ -24,6 +24,8 @@ El desarrollador está aprendiendo. No escribas funcionalidades enteras por tu c
 | Base de datos | `docker compose up -d` | `docker compose up -d` |
 | Servidor | `uvicorn app.main:app --reload --reload-dir app` | `uvicorn app.main:app --reload --reload-dir app` |
 | Comprobar | `curl.exe http://localhost:8000/health` | `curl http://localhost:8000/health` |
+| Migración nueva | `alembic revision --autogenerate -m "..."` | `alembic revision --autogenerate -m "..."` |
+| Aplicar migraciones | `alembic upgrade head` | `alembic upgrade head` |
 
 ## Reglas
 
