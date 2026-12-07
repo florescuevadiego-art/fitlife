@@ -37,7 +37,7 @@ El desarrollador está aprendiendo. No escribas funcionalidades enteras por tu c
 - Los cambios en las tablas, siempre con una migración de Alembic.
 - Dependencias con versión fija (`==`) en `requirements.txt`.
 - No hagas `git push` ni fusiones pull requests.
-
+- Contraseñas solo con hash (`app/security.py`). Nunca se guardan ni se devuelven en claro: las respuestas usan los esquemas de `app/schemas.py`.
 ## Estilo
 
 - Código en inglés (funciones, variables, clases, columnas). En español: los textos que ve el usuario, los comentarios y la documentación.
