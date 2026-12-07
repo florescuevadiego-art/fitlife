@@ -22,7 +22,7 @@ El desarrollador está aprendiendo. No escribas funcionalidades enteras por tu c
 |---|---|---|
 | Activar el entorno | `.\.venv\Scripts\Activate.ps1` | `source .venv/bin/activate` |
 | Base de datos | `docker compose up -d` | `docker compose up -d` |
-| Servidor | `uvicorn app.main:app --reload` | `uvicorn app.main:app --reload` |
+| Servidor | `uvicorn app.main:app --reload --reload-dir app` | `uvicorn app.main:app --reload --reload-dir app` |
 | Comprobar | `curl.exe http://localhost:8000/health` | `curl http://localhost:8000/health` |
 
 ## Reglas
@@ -38,5 +38,5 @@ El desarrollador está aprendiendo. No escribas funcionalidades enteras por tu c
 
 ## Estilo
 
-- Backend: funciones de las rutas en español (`registrar_comida`); modelos y columnas en inglés.
+- Código en inglés (funciones, variables, clases, columnas). En español: los textos que ve el usuario, los comentarios y la documentación.
 - Código limpio. Comenta solo el porqué, nunca lo obvio.
